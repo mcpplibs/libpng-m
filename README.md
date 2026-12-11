@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libpng) as the `libpng` feature (`import mcpplibs.mwrap.libpng;`). This repository and its published packages stay as they are and get no new releases.
+
 # libpng
 
 > libpng, the PNG reference library, through C++23 modules.
