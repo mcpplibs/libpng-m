@@ -1,4 +1,5 @@
-> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libpng) as the `libpng` feature (`import mcpplibs.mwrap.libpng;`). This repository and its published packages stay as they are and get no new releases.
+> [!WARNING]
+> This repository has moved to [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap), where [`libpng`](https://github.com/mcpplibs/mwrap/tree/main/modules/libpng) is maintained; it gets no new releases.
 
 # libpng
 
